@@ -1,6 +1,6 @@
-_**A self that goes on changing is a self that goes on living.**_
+_**You can do nothing to change the past, and the future will never come exactly as you plan or hope for.**_
 
-Virginia Woolf
+Dan Millman
   <p align="center"><img height="180em" src="https://github.com/Syuq/Syuq/blob/main/devcard.svg" width="300" alt="Wine's Dev Card"/>
   <img height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=Syuq&theme=black-ice&hide_border=true&stroke=0000&background=0D1117&ring=e05397&fire=e05397&currStreakLabel=e05397" alt="Syuq" /></p>
 
