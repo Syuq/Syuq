@@ -1,6 +1,6 @@
-_**Even in the grave, all is not lost.**_
+_**Dreams do come true, if we only wish hard enough, You can have anything in life if you will sacrifice everything else for it.**_
 
-Edgar Allan Poe
+James Matthew Barrie
   <p align="center"><img height="180em" src="https://github.com/Syuq/Syuq/blob/main/devcard.svg" width="300" alt="Wine's Dev Card"/>
   <img height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=Syuq&theme=black-ice&hide_border=true&stroke=0000&background=0D1117&ring=e05397&fire=e05397&currStreakLabel=e05397" alt="Syuq" /></p>
 
