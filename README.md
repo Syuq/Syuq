@@ -1,4 +1,4 @@
-_**The road to success is always under construction.**_
+_**Don't let your mind stop you.**_
 
 Steve Harvey
   <p align="center"><img height="180em" src="https://github.com/Syuq/Syuq/blob/main/devcard.svg" width="300" alt="Wine's Dev Card"/>
