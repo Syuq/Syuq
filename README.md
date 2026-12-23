@@ -1,6 +1,6 @@
-_**A very little key will open a very heavy door.**_
+_**If you throw away all thoughts of attainment, you will then come to see the real purpose of your quest.**_
 
-Charles Dickens
+Seungsahn
   <p align="center"><img height="180em" src="https://github.com/Syuq/Syuq/blob/main/devcard.svg" width="300" alt="Wine's Dev Card"/>
   <img height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=Syuq&theme=black-ice&hide_border=true&stroke=0000&background=0D1117&ring=e05397&fire=e05397&currStreakLabel=e05397" alt="Syuq" /></p>
 
